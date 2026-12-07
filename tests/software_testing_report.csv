@@ -1,0 +1,69 @@
+Test,Status
+Artifact: forecasting_features.parquet,PASS
+Artifact: xgboost_model.json,PASS
+Artifact: ann_model.keras,PASS
+Artifact: lstm_model.keras,PASS
+Artifact: hybrid_metadata.json,PASS
+Artifact: final_test_comparison.csv,PASS
+Artifact: shap_explanations.parquet,PASS
+Artifact: conformal_metadata.json,PASS
+Artifact: conformal_evaluation.csv,PASS
+Artifact: uncertainty_predictions.parquet,PASS
+Artifact: optimization_summary.csv,PASS
+Artifact: optimized_workforce_plans.parquet,PASS
+Artifact: scenario_summary.csv,PASS
+Artifact: scenario_simulation_results.parquet,PASS
+Artifact: live_forecast_predictions.csv,PASS
+Test records: 3100,PASS
+Test facilities: 100,PASS
+No duplicate facility-date records,PASS
+December test period,PASS
+31 observations per test facility,PASS
+Hybrid AI: finite predictions,PASS
+Hybrid AI: evaluation metrics verified,PASS
+Chronos-2: finite predictions,PASS
+Chronos-2: evaluation metrics verified,PASS
+XGBoost: finite predictions,PASS
+XGBoost: evaluation metrics verified,PASS
+Seasonal Naive: finite predictions,PASS
+Seasonal Naive: evaluation metrics verified,PASS
+ANN: finite predictions,PASS
+ANN: evaluation metrics verified,PASS
+LSTM: finite predictions,PASS
+LSTM: evaluation metrics verified,PASS
+Persistence Naive: finite predictions,PASS
+Persistence Naive: evaluation metrics verified,PASS
+Hybrid weights sum to one,PASS
+Hybrid prediction consistency,PASS
+Nonnegative lower bounds,PASS
+Valid prediction intervals,PASS
+Uncertainty coverage verified,PASS
+Optimization records: 6200,PASS
+Regular capacity constraints,PASS
+Nonnegative shift allocations,PASS
+Planning targets satisfied,PASS
+Simulated staffing costs verified,PASS
+Eight operational scenarios,PASS
+Scenario simulations: 24800,PASS
+3100 records per scenario,PASS
+Scenario capacity constraints,PASS
+Scenario uncovered hours verified,PASS
+Fresh forecasts: 100,PASS
+Unique fresh forecast facilities,PASS
+Fresh forecast date verified,PASS
+Fresh predictions are finite,PASS
+Fresh workforce allocation,PASS
+Fresh staffing cost verified,PASS
+Final dashboard available,PASS
+Dashboard module: overview,PASS
+Dashboard module: forecast,PASS
+Dashboard module: models,PASS
+Dashboard module: explain,PASS
+Dashboard module: risk,PASS
+Dashboard module: optimizer,PASS
+Dashboard module: scenarios,PASS
+Dashboard module: freshForecast,PASS
+Dashboard historical records verified,PASS
+Dashboard fresh forecasts verified,PASS
+Dashboard seven models verified,PASS
+Dashboard eight scenarios verified,PASS

@@ -1,0 +1,13 @@
+{
+  "shift_hours": 8,
+  "employee_hourly_cost": 30,
+  "contract_hourly_cost": 45,
+  "currency": "USD",
+  "costs_are_simulated": true,
+  "contract_capacity": "Assumed unlimited",
+  "regular_capacity": "Previous day employee hours",
+  "staffing_target": "Forecast of reported staffing hours",
+  "additional_estimated_cost": 3030000.0,
+  "gap_reduction_hours": 12801.769721984863,
+  "coverage_improvement": 31.0
+}

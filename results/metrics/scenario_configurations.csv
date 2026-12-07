@@ -1,0 +1,9 @@
+Scenario,Demand_Multiplier,Capacity_Multiplier,Contract_Cost_Multiplier,Contract_Shift_Limit,Risk_Aware
+Normal Operations,1.0,1.0,1.0,,False
+Increased Demand,1.1,1.0,1.0,,False
+Critical Demand,1.25,1.0,1.0,,False
+Employee Shortage,1.0,0.8,1.0,,False
+Contract Price Inflation,1.0,1.0,1.3,,False
+Contract Shortage,1.0,1.0,1.0,10.0,False
+Combined Crisis,1.25,0.8,1.3,10.0,False
+Risk-Aware Planning,1.0,1.0,1.0,,True

@@ -1,0 +1,13 @@
+{
+  "sequence_length": 28,
+  "input_features": [
+    "Total_Staffing_Hours",
+    "MDScensus"
+  ],
+  "scale": [
+    311.2691345214844,
+    84.0207290649414
+  ],
+  "training_samples": 150000,
+  "training_seconds": 7.968581438064575
+}

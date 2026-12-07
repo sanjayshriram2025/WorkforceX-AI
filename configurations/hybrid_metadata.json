@@ -1,0 +1,6 @@
+{
+  "chronos_weight": 0.86,
+  "xgboost_weight": 0.14,
+  "tuning_period": "September 2024",
+  "evaluation_period": "October 2024"
+}

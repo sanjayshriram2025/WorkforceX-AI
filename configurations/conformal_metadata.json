@@ -1,0 +1,8 @@
+{
+  "alpha": 0.2,
+  "nominal_coverage": 0.8,
+  "hybrid_uncertainty_margin": 22.405654907226562,
+  "chronos_adjustment": 2.25323486328125,
+  "calibration_observations": 3000,
+  "test_observations": 3100
+}

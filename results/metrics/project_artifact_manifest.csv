@@ -1,0 +1,14 @@
+Artifact,Available
+forecasting_features.parquet,True
+xgboost_model.json,True
+ann_model.keras,True
+lstm_model.keras,True
+hybrid_metadata.json,True
+final_test_comparison.csv,True
+shap_feature_importance.csv,True
+conformal_evaluation.csv,True
+optimization_summary.csv,True
+scenario_summary.csv,True
+uncertainty_predictions.parquet,True
+optimized_workforce_plans.parquet,True
+scenario_simulation_results.parquet,True

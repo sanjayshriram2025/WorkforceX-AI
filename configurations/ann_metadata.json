@@ -1,0 +1,25 @@
+{
+  "target_scale": 312.5487060546875,
+  "feature_columns": [
+    "Day_of_Week",
+    "Month",
+    "Day_of_Month",
+    "Is_Weekend",
+    "Day_Sin",
+    "Day_Cos",
+    "Month_Sin",
+    "Month_Cos",
+    "Lag_1",
+    "Lag_7",
+    "Lag_14",
+    "Lag_28",
+    "Rolling_Mean_7",
+    "Rolling_Mean_14",
+    "Rolling_Mean_28",
+    "Rolling_Std_7",
+    "Census_Lag_1",
+    "Census_Lag_7",
+    "Employee_Lag_1",
+    "Contract_Lag_1"
+  ]
+}
